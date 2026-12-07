@@ -1,0 +1,6 @@
+{
+  "name": "Aditya Piano",
+  "description": "Offline 88-key polyphonic studio piano with Grand Piano, Electric Piano, and Organ voices, multi-touch keyboard, metronome, and recording studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
